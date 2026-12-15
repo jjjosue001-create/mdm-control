@@ -1,1 +1,19 @@
-{"version":1,"equipos":{}}
+{
+  "version": 1,
+  "equipos": {
+    "VWY8GA": [
+      {
+        "id": "mxnypyfm-8hhym",
+        "creado": "2026-12-15T00:27:47.218Z",
+        "accion": "bloquear",
+        "mensaje": "Tu equipo está bloqueado por falta de pago. Pasa por la tienda.",
+        "telefono": "",
+        "dias": 0,
+        "fecha_cuota": "",
+        "politica": "",
+        "valor": "",
+        "firma": "d3e6767bc5f231919ed21b60d1eeb869ba484e97a2af2a545b6699233e5ff110"
+      }
+    ]
+  }
+}
